@@ -1,0 +1,23 @@
+{
+  "name": "Pejabat Kesihatan Pergigian Daerah Johor Bahru – Dental Fee Calculator",
+  "short_name": "PKPDJB Fees",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#123b35",
+  "description": "Internal dental fee reference calculator",
+  "icons": [
+    {
+      "src": "pkpdjb-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pkpdjb-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
