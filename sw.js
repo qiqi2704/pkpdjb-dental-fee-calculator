@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dentafee-v08';
+const CACHE_NAME = 'dentafee-v09';
 const APP_FILES = ['./','./index.html','./app.js','./fees.js','./supabase-config.js','./manifest.webmanifest','./dentafee-icon-192.png','./dentafee-icon-512.png','./dentafee-logo-1024.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_FILES)));self.skipWaiting()});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))));self.clients.claim()});
