@@ -1,0 +1,21 @@
+{
+  "name": "DentaFee",
+  "short_name": "DentaFee",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#123b35",
+  "description": "Dental Fee Calculator",
+  "icons": [
+    {
+      "src": "dentafee-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "dentafee-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
