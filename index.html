@@ -40,8 +40,21 @@ header .brand img{
     <form id="loginForm">
       <div class="field"><label for="adminEmail">Admin email / username</label><input id="adminEmail" type="email" autocomplete="username" required placeholder="Authorised admin email"></div>
       <div class="field" style="margin-top:10px"><label for="adminPassword">Password</label><input id="adminPassword" type="password" autocomplete="current-password" required placeholder="Password"></div>
-      <div class="admin-actions" style="margin-top:14px"><button type="submit" id="loginSubmit">Log in</button></div>
+      <div class="admin-actions" style="margin-top:14px"><button type="submit" id="loginSubmit">Log in</button><button class="secondary" type="button" id="forgotPasswordBtn">Forgot password?</button></div>
       <p id="loginStatus" class="admin-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="passwordResetSection" class="hidden">
+  <div class="panel login-card">
+    <div class="row between"><h2 style="margin:0">Set a new password</h2></div>
+    <p class="small muted">Your password-reset link has been verified. Enter and confirm your new administrator password below.</p>
+    <form id="passwordResetForm">
+      <div class="field"><label for="newAdminPassword">New password</label><input id="newAdminPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></div>
+      <div class="field" style="margin-top:10px"><label for="confirmAdminPassword">Confirm new password</label><input id="confirmAdminPassword" type="password" autocomplete="new-password" minlength="8" required placeholder="Re-enter new password"></div>
+      <div class="admin-actions" style="margin-top:14px"><button type="submit" id="saveNewPasswordBtn">Save new password</button></div>
+      <p id="resetStatus" class="admin-status" role="status"></p>
     </form>
   </div>
 </section>
