@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dentafee-v12';
+const CACHE_NAME = 'dentafee-v13';
 const APP_FILES = ['./','./index.html','./app.js','./fees.js','./supabase-config.js','./manifest.webmanifest','./dentafee-icon-192.png','./dentafee-icon-512.png','./dentafee-logo-transparent.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
